@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS php_tp_upload CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE php_tp_upload;
+
+CREATE TABLE IF NOT EXISTS uploads (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    original_name VARCHAR(255) NOT NULL,
+    stored_name VARCHAR(255) NOT NULL,
+    mime_type VARCHAR(100) NOT NULL,
+    file_size INT UNSIGNED NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
